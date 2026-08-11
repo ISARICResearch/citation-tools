@@ -28,6 +28,7 @@ keywords = [
 
 requires-python = ">=3.12"
 dependencies = [
+  "apify-client[brotli]",
   "cffconvert",
   "citationlib",
   "pandas>=2.0",
