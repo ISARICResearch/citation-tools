@@ -227,11 +227,13 @@ source = { editable = "." }
 dependencies = [
     { name = "apify-client", extra = ["brotli"] },
     { name = "cffconvert" },
-    { name = "citationlib" },
     { name = "pandas" },
 ]
 
 [package.optional-dependencies]
+citation = [
+    { name = "citationlib" },
+]
 dev = [
     { name = "pre-commit" },
     { name = "pytest" },
@@ -241,12 +243,12 @@ dev = [
 requires-dist = [
     { name = "apify-client", extras = ["brotli"] },
     { name = "cffconvert" },
-    { name = "citationlib" },
+    { name = "citationlib", marker = "extra == 'citation'" },
     { name = "pandas", specifier = ">=2.0" },
     { name = "pre-commit", marker = "extra == 'dev'" },
     { name = "pytest", marker = "extra == 'dev'" },
 ]
-provides-extras = ["dev"]
+provides-extras = ["dev", "citation"]
 
 [[package]]
 name = "citationlib"
