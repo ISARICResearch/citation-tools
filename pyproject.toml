@@ -1,64 +1,49 @@
-[build-system]
-  requires = ["uv_build>=0.12.3,<0.13"]
-  build-backend = "uv_build"
-
 [project]
   name = "citation-tools"
   version = "0.1.0"
   description = "Generic tools and utilities for citation management and metrics"
 
-authors = [
-    { name = "Sandeep Murthy", email = "sandeep.murthy@ndm.ox.ac.uk" }
-]
+  authors = [
+      { name = "Sandeep Murthy", email = "sandeep.murthy@ndm.ox.ac.uk" }
+  ]
 
-maintainers = [
-    { name = "Sandeep Murthy", email = "sandeep.murthy@ndm.ox.ac.uk" }
-]
+  maintainers = [
+      { name = "Sandeep Murthy", email = "sandeep.murthy@ndm.ox.ac.uk" }
+  ]
 
-readme = "README.md"
-license = "MIT"
+  readme = "README.md"
+  license = "MIT"
 
-keywords = [
-    "isaric",
-    "citation",
-    "citation management",
-    "citation metrics",
-]
+  keywords = [
+      "isaric",
+      "citations",
+      "citation management",
+      "citation metrics",
+  ]
 
+  requires-python = ">=3.12"
+  dependencies = [
+    "beautifulsoup4",
+    "click",
+    "requests",
+    "cffconvert",
+    "pandas>=2.0",
+  ]
 
-requires-python = ">=3.12"
-dependencies = [
-  "apify-client[brotli]",
-  "cffconvert",
-  "pandas>=2.0",
-]
-
-[project.optional-dependencies]
+[dependency-groups]
   dev = [
+    "ipdb",
+    "ipython",
     "pre-commit",
     "pytest",
+    "ruff",
   ]
-
-  citation = [
-    "citationlib",
-  ]
-
-  #docs = [
-  #  "Sphinx",
-  #  "sphinx-autobuild",
-  #  "sphinxcontrib-email",
-  #  "sphinx-copybutton",
-  #  "sphinx-gallery",
-  #  "sphinx-design",
-  #  "myst-parser",
-  #  "pylint",
-  #  "furo",
-  #  "numpydoc",
-  #  "nb2plots",
-  #  "jupyter-sphinx",
-  #]
 
 [project.urls]
   Homepage = "https://github.com/ISARICResearch/citation-tools"
   Repository = "https://github.com/ISARICResearch/citation-tools"
-  #Documentation = "https://isaric-arc.readthedocs.io"
+  Documentation = "https://github.com/ISARICResearch/citation-tools"
+
+[build-system]
+  requires = ["uv_build>=0.12.3,<0.13"]
+  build-backend = "uv_build"
