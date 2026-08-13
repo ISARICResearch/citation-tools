@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+title: citation-tools
+message: Generic tools and utilities for citation management and metrics.
+type: software
+authors:
+  - family-names: Murthy
+    given-names: Sandeep
+    email: sandeep.murthy@ndm.ox.ac.uk
+    orcid: https://orcid.org/0009-0006-8277-9389
+
+repository-code: 'https://github.com/ISARICResearch/citation-tools'
+url: 'https://github.com/ISARICResearch/citation-tools'
+abstract: Generic tools and utilities for citation management and metrics.
+keywords:
+    - isaric
+    - citations
+    - citation management
+    - citation metrics
+    - infectious disease
+    - pandemic
+    - disease outbreak
+    - clinical epidemiology
+    - disease outbreak response
+    - analysis and research compendium
+    - data capture
+license: MIT
+version: 0.1.0
