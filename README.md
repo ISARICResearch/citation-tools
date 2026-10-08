@@ -2,6 +2,8 @@
 
 A collection of generic tools and utilities for citation management and metrics.
 
+🚧 UNDER DEVELOPMENT. 🚧
+
 ## Setting up the project
 
 1. Clone the repo, e.g. Git over SSH (assuming you've set up SSH keys correctly):
